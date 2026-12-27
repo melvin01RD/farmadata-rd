@@ -1,0 +1,27 @@
+{
+  "fecha_calculo": "2026-12-27",
+  "sha256_fuente": "28a0f4ed25c22b28d47042dff5b8946580e75c146732fc22b077499a9e5b071a",
+  "filas_fuente": 110638,
+  "filas_medicamentos": 53620,
+  "rechazos": {
+    "sin fecha de vencimiento": 5,
+    "sin nombre": 1,
+    "registro de prueba del sistema": 3
+  },
+  "filas_con_celdas_desplazadas": 12,
+  "fuente_dice_vigente_pero_vencido": 3106,
+  "fichas": 46725,
+  "fichas_vigentes": 25547,
+  "vigentes_sin_principio_activo": 3470,
+  "vigentes_sin_numero_valido": 25,
+  "vigentes_vencen_en_90_dias": 890,
+  "fabricantes_vigentes_texto": 4137,
+  "fabricantes_vigentes_agrupados": 2162,
+  "reglas_go": [
+    "la fuente trae al menos 100000 filas",
+    "menos de 1% de medicamentos rechazados",
+    "ids de ficha únicos",
+    "ningún trámite huérfano",
+    "todas las fichas con nombre y vencimiento"
+  ]
+}
